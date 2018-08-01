@@ -3,6 +3,8 @@
 | ----------------- |:-----------:| ----------------------------- |
 | `id`              | integer     | not null, primary key         |
 | `username`        | string      | not null, indexed             |
+| `fname`           | string      | not null                      |
+| `lname`           | string      | not null                      |
 | `email`           | string      | not null, indexed, unique     |
 | `img_url`         | string      | optional                      |
 | `password_digest` | string      | not null                      |
