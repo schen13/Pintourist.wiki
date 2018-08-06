@@ -1,9 +1,8 @@
-Welcome to the Pintourist wiki!
+Welcome to the Pintourist wiki, tourist!
 
 # Pintourist Proposal
 
-What would you like to see?
-+ [MVP list](MVP-List)
++ [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
 + [Sample State](Sample-State)
 + [Frontend Routes and Components](Frontend-Routes-and-Components)
