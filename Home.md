@@ -1,4 +1,4 @@
-Welcome to the Pintourist wiki, tourist!
+Welcome to the Pintourist wiki, fellow tourist!
 
 # Pintourist Proposal
 
