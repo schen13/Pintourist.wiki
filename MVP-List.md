@@ -25,6 +25,6 @@ Pintourist, a Pinterest clone, is a social media application where users can dis
 * Logged in users can see how many followers and followings they have
 
 ### 6. Discover Feed (8/15/18, 1.5 days)
-* Logged in users have a home page with a feed of pins they might like
+* Logged in users have a home page with a feed of all pins
 
 ### 7. Production README (8/17/18, 0.5 days)
