@@ -2,17 +2,17 @@
 | column name       |  data type  |  details                      |
 | ----------------- |:-----------:| ----------------------------- |
 | `id`              | integer     | not null, primary key         |
-| `username`        | string      | not null, indexed             |
+| `username`        | string      | not null, indexed, unique     |
 | `fname`           | string      | not null                      |
 | `lname`           | string      | not null                      |
 | `email`           | string      | not null, indexed, unique     |
-| `img_url`         | string      | optional                      |
 | `password_digest` | string      | not null                      |
 | `session_token`   | string      | not null, indexed, unique     |
 | `created_at`      | datetime    | not null                      |
 | `updated_at`      | datetime    | not null                      |
 
 * index on `:username, unique: true`
+* index on `:email, unique: true`
 * index on `:session_token, unique: true`
 
 # `boards`
@@ -24,7 +24,7 @@
 | `title`         | string      | not null                       |
 | `description`   | string      | optional                       |
 | `category`      | string      | optional                       |
-| `is_secret`     | boolean     | not null                       |
+| `is_secret`     | boolean     | optional                       |
 | `collab_id`     | integer     | optional, foreign key          |
 | `created_at`    | datetime    | not null                       |
 | `updated_at`    | datetime    | not null                       |
@@ -41,7 +41,6 @@
 | `user_id`       | integer     | not null, indexed, foreign key |
 | `url`           | string      | not null                       |
 | `description`   | string      | optional                       |
-| `img_url`       | string      | not null                       |
 | `created_at`    | datetime    | not null                       |
 | `updated_at`    | datetime    | not null                       |
 
