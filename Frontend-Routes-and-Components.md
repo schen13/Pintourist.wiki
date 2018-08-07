@@ -11,7 +11,12 @@ Components are organized as follows:
 The following routes, defined in `AppContent`, will render components between `NavBar` and `Footer`.
 
 * `/`
+  * `LoginModal`
+* `/home`
   * `HomeFeed`
+    * `Pins`
+    * `PinModal`
+  * `CreatePinModal`
 * `/login`
   * `SessionForm`
 * `/signup`
