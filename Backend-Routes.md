@@ -26,6 +26,7 @@
 
 ### `pins`
 
+- `GET /api/pins` - display all pins for home feed
 - `GET /api/pins/:id` - show a specific pin
 - `POST /api/pins` - create a new pin
 - `PATCH /api/pins/:id` - edit a specific pin
