@@ -2,7 +2,7 @@ Welcome to the Pintourist wiki, fellow tourist!
 
 # Pintourist Proposal
 
-[Pintourist Live]()
+[Pintourist Live](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 + [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
 + [Sample State](Sample-State)
