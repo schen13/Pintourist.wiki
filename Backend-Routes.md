@@ -8,7 +8,7 @@
 
 ### `users`
 
-- `GET /api/users/:user_id` - return a user's information, including user's boards and pins
+- `GET /api/users/:id` - return a user's information, including user's boards and pins
 - `POST /api/users` - sign up a new user
 - `PATCH /api/users/:id` - edit user profile
 
