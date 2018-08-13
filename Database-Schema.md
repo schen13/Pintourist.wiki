@@ -37,7 +37,7 @@
 | `id`          |  integer  | not null, primary key          |
 | `user_id`     |  integer  | not null, indexed, foreign key |
 | `url`         |  string   | not null                       |
-| `description` |  string   | optional                       |
+| `description` |  text     | optional                       |
 | `created_at`  | datetime  | not null                       |
 | `updated_at`  | datetime  | not null                       |
 
