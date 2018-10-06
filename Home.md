@@ -2,7 +2,7 @@ Welcome to the Pintourist wiki, fellow tourist!
 
 # Pintourist Proposal
 
-[Pintourist Live](https://pintouristapp.herokuapp.com/#/)
+[Pintourist Live](http://www.pintourist.co)
 + [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
 + [Sample State](Sample-State)
